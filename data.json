@@ -1,0 +1,136 @@
+{
+  "habits": [
+    {
+      "id": "1",
+      "title": "po",
+      "type": "binary",
+      "category": "Mindset",
+      "color": "#ec4899",
+      "createdAt": "2026-03-20T12:31:15.155Z",
+      "streak": 0,
+      "bestStreak": 1,
+      "durationDays": null,
+      "endDate": null,
+      "targetValue": 1,
+      "unit": ""
+    },
+    {
+      "id": "2",
+      "title": "Reels 35 min",
+      "type": "binary",
+      "targetValue": 20,
+      "unit": "pages",
+      "category": "Mindset",
+      "color": "#22c55e",
+      "createdAt": "2026-03-20T12:31:15.155Z",
+      "streak": 0,
+      "bestStreak": 1,
+      "durationDays": 7,
+      "endDate": "2026-04-26"
+    },
+    {
+      "id": "3",
+      "title": "face wash",
+      "type": "binary",
+      "targetValue": 8,
+      "unit": "glasses",
+      "category": "Appearance",
+      "color": "#f59e0b",
+      "createdAt": "2026-03-20T12:31:15.155Z",
+      "streak": 0,
+      "bestStreak": 1,
+      "durationDays": 7,
+      "endDate": "2026-04-26"
+    },
+    {
+      "title": "food",
+      "category": "Health",
+      "type": "binary",
+      "targetValue": 1,
+      "unit": "",
+      "color": "#8b5cf6",
+      "durationDays": 7,
+      "endDate": "2026-04-26",
+      "id": "1776602899806",
+      "createdAt": "2026-04-19T12:48:19.806Z",
+      "streak": 0,
+      "bestStreak": 1
+    },
+    {
+      "title": "work",
+      "category": "Finance",
+      "type": "binary",
+      "targetValue": 1,
+      "unit": "",
+      "color": "#14b8a6",
+      "durationDays": 7,
+      "endDate": "2026-04-26",
+      "id": "1776603037721",
+      "createdAt": "2026-04-19T12:50:37.721Z",
+      "streak": 0,
+      "bestStreak": 3
+    },
+    {
+      "title": "wake up 6.30 am",
+      "category": "Mindset",
+      "type": "binary",
+      "targetValue": 1,
+      "unit": "",
+      "color": "#ef4444",
+      "durationDays": 7,
+      "endDate": "2026-04-26",
+      "id": "1776603580381",
+      "createdAt": "2026-04-19T12:59:40.381Z",
+      "streak": 1,
+      "bestStreak": 1
+    }
+  ],
+  "logs": {
+    "2026-04-19": {
+      "1": false,
+      "2": true,
+      "3": false,
+      "1776602899806": true,
+      "1776603037721": true
+    },
+    "2026-04-18": {
+      "1776603037721": true
+    },
+    "2026-04-17": {},
+    "2026-04-16": {},
+    "2026-04-15": {
+      "1": true
+    },
+    "2026-04-14": {
+      "1": true
+    },
+    "2026-04-13": {
+      "1": true
+    },
+    "2026-04-12": {
+      "1": true
+    },
+    "2026-04-11": {},
+    "2026-04-10": {},
+    "2026-04-09": {},
+    "2026-04-08": {},
+    "2026-04-07": {},
+    "2026-04-06": {},
+    "2026-04-20": {
+      "1": true,
+      "1776603037721": true,
+      "1776602899806": true
+    },
+    "2026-04-21": {
+      "1": true,
+      "1776603037721": true
+    }
+  },
+  "theme": {
+    "primary": "#8b5cf6",
+    "accent": "#06b6d4"
+  },
+  "level": 1,
+  "lastLevelCheck": "2026-05-06",
+  "weekStartDay": 0
+}
